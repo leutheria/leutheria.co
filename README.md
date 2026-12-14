@@ -151,8 +151,8 @@ The logo is the source of the palette: `--accent` is `#327571`, the mark's deepe
 colour and the only one of its three greens dark enough to carry text and button fills
 at WCAG AA on white.
 
-The mark lives **inline** in `src/components/logo.tsx`, vectorised from
-`Brand/logo-square.svg`. Illustrator exported its fills as CSS classes in a `<style>`
+The mark lives **inline** in `src/components/logo.tsx`, vectorised from the
+brand's `logo-square.svg` (kept outside the repo). Illustrator exported its fills as CSS classes in a `<style>`
 block; inside an inline SVG those names are global and would collide, so they were
 resolved to literal `fill` attributes. Because the mark carries its own colours and
 reads on both backgrounds, there is no dark-mode variant to keep in sync.

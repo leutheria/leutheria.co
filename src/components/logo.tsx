@@ -2,7 +2,7 @@ import clsx from 'clsx'
 import { Link } from '@/i18n/navigation'
 
 /**
- * The Leutheria mark, inlined from `Brand/logo-square.svg`.
+ * The Leutheria mark, inlined from the brand's `logo-square.svg` (kept outside the repo).
  *
  * Illustrator exported the fills as CSS classes in a `<style>` block. Inside an
  * inline SVG those class names are global and would collide with anything else

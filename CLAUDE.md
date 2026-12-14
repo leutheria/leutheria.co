@@ -71,7 +71,8 @@ enforces it.
 `themeColor` in `src/lib/metadata.ts` (the `theme-color` meta and the web manifest) repeats
 `--background` for both schemes: update it with that token.
 
-The logo is inlined in `src/components/logo.tsx` from `Brand/logo-square.svg`, with the
+The logo is inlined in `src/components/logo.tsx` from the brand's Illustrator export
+`logo-square.svg` (kept outside the repo: there is no `Brand/` folder here), with the
 Illustrator `<style>` classes resolved to literal `fill` attributes (global class names
 inside an inline SVG collide). It needs no dark variant. If the logo is revised, re-inline
 it there and regenerate `src/app/icon.svg`, `src/app/apple-icon.png` and `public/og-image.png`.
